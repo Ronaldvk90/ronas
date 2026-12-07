@@ -5,14 +5,9 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
   };
 
-outputs = { self, nixpkgs, ... }:
+  outputs = { self, nixpkgs, ... }: {
 
-############### Output modules ##################################################
-
-nixosConfigurations = {
-
-  ronas =
-    nixpkgs.lib.nixosSystem {
+    nixosConfigurations.ronas = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
 
       modules = [
@@ -28,7 +23,7 @@ nixosConfigurations = {
         ./systemstate.nix
         ./unfree.nix
         ./users.nix
-        ];
-      };
+      ];
     };
+  };
 }
