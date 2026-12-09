@@ -2,8 +2,8 @@
 
 {
   services.nfs.server.enable = true;
-  services.nfs.server.exports = builtins.readFile /ronas/nfs/exports;
-
+  systemd.services.nfs-server.wantedBy = lib.mkForce [ ];
+  
   networking.firewall = {
     allowedTCPPorts = [ 2049 ];
     allowedUDPPorts = [ 2049 ];

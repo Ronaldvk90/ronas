@@ -32,6 +32,18 @@
 
         modules = [
           "${nixpkgs}/nixos/modules/installer/cd-dvd/installation-cd-minimal.nix"
+        ./avahi.nix
+        ./enable-flakes.nix
+        ./filesystems.nix
+        ./lemp.nix
+        ./mapstructure.nix
+        ./network.nix
+        ./nfsserver.nix
+        ./sambaserver.nix
+        ./systemdboot.nix
+        ./systemstate.nix
+        ./unfree.nix
+        ./users.nix        
         ];
       };
 
