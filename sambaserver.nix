@@ -15,4 +15,5 @@ services.samba-wsdd = {
   enable = true;
   openFirewall = true;
 };
+systemd.services.samba.wantedBy = lib.mkForce [ ];
 }
