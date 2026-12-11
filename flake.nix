@@ -30,6 +30,8 @@
         ./users.nix
         ./disk.nix
         ./ttyd.nix
+        ./qemu-guest-agent.nix
+        ./inus-agent.nix
         disko.nixosModules.disko
       ];
     };
