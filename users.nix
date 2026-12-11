@@ -5,4 +5,6 @@
     enable = true;
     passwordFilesLocation = "/ronas/users";
   };
+  
+  users.users.root.initialPassword = "ronas";
 }
