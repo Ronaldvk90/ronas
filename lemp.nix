@@ -3,7 +3,7 @@
 {
 #security.acme.acceptTerms = true;
 system.activationScripts.ronas-www = ''
-  cp ${./../webinterface/index.html} /ronas/www/index.html
+  cp ${./webinterface/index.html} /ronas/www/index.html
 '';
 
 services.nginx = {
