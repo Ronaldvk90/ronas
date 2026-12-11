@@ -36,5 +36,9 @@ services.phpfpm.pools.mypool = {
       "pm.max_requests" = 500;
     };
   };
+
+  networking.firewall = {
+    allowedTCPPorts = [ 80 ];
+  };
 }
 
