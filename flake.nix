@@ -18,7 +18,7 @@
       modules = [
         ./avahi.nix
         ./enable-flakes.nix
-        ./filesystems.nix
+        #./filesystems.nix
         ./lemp.nix
         ./mapstructure.nix
         ./network.nix
