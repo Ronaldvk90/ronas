@@ -1,12 +1,15 @@
 { config, ...}:
 
 {
-security.acme.acceptTerms = true;
+#security.acme.acceptTerms = true;
+system.activationScripts.ronas-www = ''
+  cp ${./../webinterface/index.html} /ronas/www/index.html
+'';
 
 services.nginx = {
   enable = true;
   virtualHosts."ronald.local" = {
-    enableACME = true;
+    #enableACME = true;
     forceSSL = true;
     root = "/ronas/www/";
     locations."~ \\.php$".extraConfig = ''
