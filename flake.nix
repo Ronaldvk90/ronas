@@ -5,7 +5,12 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
   };
 
-  outputs = { self, nixpkgs, ... }: {
+  disko = {
+    url = "github:nix-community/disko";
+    inputs.nixpkgs.follows = "nixpkgs";
+  };
+
+  outputs = { self, nixpkgs, disko, ... }: {
 
     nixosConfigurations.ronas = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
@@ -13,7 +18,7 @@
       modules = [
         ./avahi.nix
         ./enable-flakes.nix
-        #./filesystems.nix
+        ./filesystems.nix
         ./lemp.nix
         ./mapstructure.nix
         ./network.nix
@@ -23,6 +28,8 @@
         ./systemstate.nix
         ./unfree.nix
         ./users.nix
+        ./disk.nix
+        disko.nixosModules.disko
       ];
     };
 
