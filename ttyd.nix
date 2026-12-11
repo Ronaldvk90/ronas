@@ -16,4 +16,8 @@
       fontFamily = "Fira Code";
     };
   };
+
+    networking.firewall = {
+    allowedTCPPorts = [ 7681 ];
+  };
 }
