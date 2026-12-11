@@ -1,10 +1,13 @@
 { config, pkgs, lib, ... }:
 
 {
-  services.userborn = {
-    enable = true;
-    passwordFilesLocation = "/ronas/users";
-  };
+users.mutableUsers = true;
+users.users.root.initialPassword = "ronas";
+
+#   services.userborn = {
+#     enable = true;
+#     passwordFilesLocation = "/ronas/users";
+#   };
   
-  users.users.root.initialPassword = "ronas";
+#   users.users.root.initialPassword = "ronas";
 }
