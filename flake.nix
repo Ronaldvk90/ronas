@@ -19,7 +19,7 @@
         ./avahi.nix
         ./enable-flakes.nix
         #./filesystems.nix
-        ./lemp.nix
+        #./lemp.nix
         ./mapstructure.nix
         ./network.nix
         ./nfsserver.nix
@@ -31,7 +31,7 @@
         ./disk.nix
         ./ttyd.nix
         ./qemu-guest-agent.nix
-        ./inus-agent.nix
+        ./incus-agent.nix
         disko.nixosModules.disko
       ];
     };
