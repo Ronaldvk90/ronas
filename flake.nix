@@ -29,6 +29,7 @@
         ./unfree.nix
         ./users.nix
         ./disk.nix
+        ./ttyd.nix
         disko.nixosModules.disko
       ];
     };

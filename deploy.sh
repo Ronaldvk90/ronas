@@ -21,6 +21,7 @@ op read "op://Shared/AgeNix private key/text" > "$tmp/var/lib/agenix/agenix.key"
 
 # Install the designated machine with nixos-anywhere also copying the agenix key in place.
 nix shell nixpkgs#nixos-anywhere -c nixos-anywhere --extra-files "$tmp" --phases kexec,disko,install --flake .#$MACHINE root@"$HOST"
+ssh -t root@"$HOST" -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -q "cd /mnt && nixos-enter -c 'passwd'"
 
 # IF you have a user specified as commandline option, google-authenticator 2FA will be rolled out for that particular user.
 if [[ -n "$USER" ]]; then
