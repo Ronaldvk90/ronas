@@ -10,7 +10,7 @@ services.nginx = {
   enable = true;
   virtualHosts."ronald.local" = {
     #enableACME = true;
-    forceSSL = true;
+    #forceSSL = true;
     root = "/ronas/www/";
     locations."~ \\.php$".extraConfig = ''
       fastcgi_pass  unix:${config.services.phpfpm.pools.mypool.socket};
